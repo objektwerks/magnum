@@ -9,7 +9,7 @@ libraryDependencies ++= {
     "com.augustnagro" %% "magnum" % "2.0.0",
     "com.h2database" % "h2" % "2.4.240",
     "com.typesafe" % "config" % "1.4.3",
-    "ch.qos.logback" % "logback-classic" % "1.6.5",
+    "ch.qos.logback" % "logback-classic" % "1.6.6",
     "org.scalatest" %% "scalatest" % "3.2.19" % Test
   )
 }
